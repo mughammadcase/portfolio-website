@@ -1,4 +1,7 @@
 :root {
+  --font-body: "Barlow", Arial, sans-serif;
+  --font-heading: "Barlow Semi Condensed", Arial, sans-serif;
+
   --background-primary: #f1f5f6;
 
   --text-primary: #18252a;
@@ -43,7 +46,7 @@ html {
 
 body {
   min-height: 100vh;
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body);
 
   /* allows existing transition to fade background when switching themes, as browsers dont fade between gradients*/
   background: var(--background-primary);
@@ -53,6 +56,13 @@ body {
   transition:
     background 0.3s ease,
     color 0.3s ease;
+}
+
+h1,
+.section-header h2,
+.contact-content h2,
+.experience-block h3 {
+  font-family: var(--font-heading);
 }
 
 ul {
