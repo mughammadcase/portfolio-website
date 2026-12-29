@@ -68,8 +68,7 @@ body {
     color 0.3s ease;
 }
 
-h1,
-.contact-content h2 {
+h1 {
   font-family: var(--font-heading);
 }
 
@@ -444,122 +443,49 @@ body.dark-theme .hero-image img {
 
 /* Contact Section Styling */
 
-.contact {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 6rem 2rem 3rem;
-}
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: 6rem;
-}
-
-.contact-content h2 {
-  font-size: clamp(2.5rem, 4vw, 3.5rem);
-  margin-bottom: 1rem;
-}
-
 .contact-content p {
-  max-width: 60ch;
-  line-height: 1.8;
-  color: var(--text-body);
-  margin-bottom: 2rem;
+  max-width: 36ch;
+  font-size: 1.5rem;
+  line-height: 1.4;
 }
 
-.opportunity-list {
+.contact-links {
   display: flex;
-  flex-direction: column;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.75rem;
+  margin-top: 0.75rem;
 }
 
-.opportunity-list li {
-  font-size: 1.2rem;
+.contact-links a {
+  /* inline-block vertical padding allows for larger click area, making it easier to click on mobile devices */
+  display: inline-block;
+  padding: 0.5rem 0;
+  font-size: 1.15rem;
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
-.contact-details h3 {
-  margin-top: 2rem;
-  margin-bottom: 1.5rem;
-}
-
-.contact-item {
-  margin-bottom: 2rem;
-}
-
-.contact-item span {
-  display: block;
-  margin-bottom: 0.5rem;
-  color: var(--text-body);
-}
-
-.contact-item a {
-  font-weight: 600;
-}
-
-.contact-item a:hover {
-  opacity: 0.7;
-}
-
-@media (max-width: 699px) {
-  .contact-grid {
-    grid-template-columns: 1fr;
-    gap: 4rem;
-  }
-}
-
-/* Footer Styling */
+/* Footer styling */
 
 .footer {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 4rem 2rem;
-  text-align: center;
+  padding: 2rem;
 
-  border-top: 1px solid var(--glass-border);
-}
-
-.footer-name {
-  color: var(--text-primary);
-  font-size: 1.25rem;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
-}
-
-.footer-role {
-  color: var(--text-secondary);
-  margin-bottom: 2rem;
-}
-
-.footer-links {
   display: flex;
-  justify-content: center;
   flex-wrap: wrap;
-  gap: 1.5rem;
-  margin-bottom: 2rem;
-}
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 2rem;
 
-.footer-links a {
-  color: var(--text-body);
-  transition: opacity 0.2s ease;
-}
-
-.footer-links a:hover {
-  opacity: 0.7;
+  color: var(--text-secondary);
 }
 
 .back-to-top {
-  display: inline-block;
-  margin-bottom: 2rem;
-  color: var(--text-secondary);
-  transition: color 0.2s ease;
+  padding: 0.5rem 0;
 }
 
 .back-to-top:hover {
   color: var(--text-primary);
-}
-
-.footer-copyright {
-  font-size: 0.9rem;
-  color: var(--text-body);
 }
