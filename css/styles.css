@@ -17,6 +17,8 @@
   --button-primary: #18252a;
 
   --link: #1b6283;
+  --line: #c5d1d5;
+  --port: #a9b8bd;
 }
 
 /* Dark Mode Styling */
@@ -37,6 +39,8 @@ body.dark-theme {
   --button-primary: #edf2f1;
 
   --link: #a9d8e6;
+  --line: #46585f;
+  --port: #43565d;
 }
 
 * {
@@ -64,8 +68,7 @@ body {
 
 h1,
 .section-header h2,
-.contact-content h2,
-.experience-block h3 {
+.contact-content h2 {
   font-family: var(--font-heading);
 }
 
@@ -354,6 +357,45 @@ body.dark-theme .hero-image img {
   color: var(--text-secondary);
 }
 
+/* Certificates Section Styling */
+
+.certificate-list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.15rem;
+}
+
+.certificate-list li:first-child {
+  padding-top: 0.25rem;
+}
+
+.certificate-name {
+  font-weight: 600;
+}
+
+.certificate-date {
+  color: var(--text-secondary);
+}
+
+.certificate-list .spare-port {
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.9rem;
+
+  border-bottom: none;
+  color: var(--text-secondary);
+}
+
+.spare-port svg {
+  flex: none;
+}
+
 /* Projects Section Styling */
 
 .projects {
@@ -452,69 +494,6 @@ body.dark-theme .hero-image img {
     grid-template-columns: 1fr;
   }
 }
-
-/* Experience and Education Styling */
-
-.experience-education {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 6rem 2rem 3rem;
-}
-
-.experience-container {
-  display: flex;
-  flex-direction: column;
-  gap: 4rem;
-}
-
-.experience-block h3 {
-  font-size: 1.5rem;
-  margin-bottom: 1.5rem;
-}
-
-.experience-card {
-  padding: 2rem;
-  border-radius: 1.5rem;
-  background: var(--glass-background);
-  border: 1px solid var(--glass-border);
-  backdrop-filter: blur(18px);
-  box-shadow:
-    0 10px 30px rgba(0, 0, 0, 0.05),
-    inset 0 1px 0 rgba(255, 255, 255, 0.6);
-}
-
-.experience-card h4 {
-  font-size: 1.25rem;
-  margin-bottom: 0.5rem;
-}
-
-.company-name {
-  color: var(--text-secondary);
-  margin-bottom: 1.5rem;
-  font-weight: 500;
-}
-
-.experience-description {
-  line-height: 1.8;
-  color: var(--text-body);
-  margin-bottom: 1.5rem;
-  max-width: 70ch;
-}
-
-.experience-skills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-}
-
-.experience-skills span {
-  background: var(--glass-background);
-  font-size: 0.9rem;
-  border: 1px solid var(--glass-border);
-  padding: 0.5rem 1rem;
-  border-radius: 999px;
-}
-
 /* Contact Section Styling */
 
 .contact {
