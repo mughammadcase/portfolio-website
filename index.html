@@ -12,7 +12,7 @@
 
     <link rel="icon" href="./assets/favicon.ico" type="image/x-icon" />
 
-    <!-- Preconnect to prevent initial connection delay but tradeoff of increased data usage (to be reviewed later)-->
+    <!-- Preconnect allows font servers to connect early, so the fonts can start downloading sooner -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
 
     <!-- crossorigin attribute tells the browser to fetch an external resource using Cross-Origin Resource Sharing (CORS) and controls whether credentials (like cookies or client certificates) are sent -->
@@ -53,30 +53,30 @@
       </div>
     </header>
     <main>
-      <!-- About Section -->
+      <!-- hero Section -->
 
-      <section id="about" class="about">
-        <div class="about-content">
-          <p class="about-intro">Hello, I'm</p>
+      <section id="about" class="hero">
+        <div class="hero-content">
+          <p class="hero-intro">Hello, I'm</p>
 
           <h1>Mughammad Case</h1>
 
           <h2>Software Developer</h2>
 
-          <p class="about-description">
+          <p class="hero-description">
             I enjoy building modern web applications, creating intuitive user
             experiences, and continuously improving my development skills
             through practical projects.
           </p>
 
-          <div class="about-actions">
+          <div class="hero-actions">
             <a href="#projects" class="primary-button"> View Projects </a>
 
             <a href="#contact" class="secondary-button"> Contact Me </a>
           </div>
         </div>
 
-        <div class="about-image">
+        <div class="hero-image">
           <img
             src="./assets/mugcas-portfolio.jpg"
             alt="Portrait of Mughammad Case"
