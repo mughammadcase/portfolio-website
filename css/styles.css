@@ -330,6 +330,30 @@ body.dark-theme .hero-image img {
   color: var(--text-secondary);
 }
 
+/* Experience Section Styling */
+
+.role-list {
+  display: grid;
+  gap: 2rem;
+}
+
+.role h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.role p {
+  max-width: 62ch;
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.role-meta {
+  margin-bottom: 0.5rem;
+  color: var(--text-secondary);
+}
+
 /* Projects Section Styling */
 
 .projects {
