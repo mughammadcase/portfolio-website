@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page not found | Mughammad Case</title>
+
+    <link rel="icon" href="/portfolio-website/assets/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@700&display=swap"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <a href="/portfolio-website/">Mughammad Case</a>
+        <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      </nav>
+    </header>
+
+    <main class="lost-packet">
+      <!-- A unplugged cable next to a port with its lights off -->
+      <svg width="190" height="44" viewBox="0 0 190 44" aria-hidden="true">
+        <path d="M0 20h80v4H0z" fill="var(--cable)" />
+        <path d="M78 16l10-3v18l-10-3z" fill="var(--cable)" />
+        <rect x="88" y="11" width="24" height="22" rx="3" fill="var(--cable)" />
+        <path
+          d="M104 16h7M104 20h7M104 24h7M104 28h7"
+          stroke="#e3be62"
+          stroke-width="2"
+        />
+        <rect x="150" width="40" height="44" rx="4" fill="var(--port)" />
+        <path d="M157 38V14h26v24z" fill="#121a1d" />
+        <path d="M157 5h6v5h-6zM177 5h6v5h-6z" fill="#121a1d" />
+      </svg>
+
+      <h1>This packet got lost</h1>
+
+      <p>
+        Well, not really. Your request reached the server just fine, but there's
+        no page here. It sent back the code 404, which means "not found".
+      </p>
+
+      <a href="/portfolio-website/" class="primary-button"
+        >Go to the homepage</a
+      >
+    </main>
+
+    <script type="module">
+      import { initTheme } from "/portfolio-website/js/theme.js";
+
+      initTheme();
+    </script>
+  </body>
+</html>

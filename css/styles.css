@@ -559,3 +559,28 @@ body.dark-theme .hero-image img {
 .back-to-top:hover {
   color: var(--text-primary);
 }
+
+/* 404 Page Styling */
+
+/* 404 Page Styling */
+
+.lost-packet {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6rem 2rem;
+}
+
+.lost-packet h1 {
+  margin: 2rem 0 1.25rem;
+  font-size: clamp(2.75rem, 7vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+
+.lost-packet p {
+  max-width: 52ch;
+  margin-bottom: 2rem;
+  font-size: 1.3rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
