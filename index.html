@@ -5,12 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="author" content="Mughammad Case" />
     <meta
-      name="keywords"
-      content="developer, portfolio, HTML,  CSS, Javascript"
+      name="description"
+      content="Mughammad Case, a resolution analyst in Cape Town moving into networking. Experience, certificates and projects."
     />
-    <title>Mughammad Case | Developer Portfolio</title>
+
+    <title>Mughammad Case | Technical Support and Networking</title>
 
     <link rel="icon" href="./assets/favicon.ico" type="image/x-icon" />
+
+    <!-- Preconnect allows font servers to connect early, so the fonts can start downloading sooner -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <!-- crossorigin attribute tells the browser to fetch an external resource using Cross-Origin Resource Sharing (CORS) and controls whether credentials (like cookies or client certificates) are sent -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@700&display=swap"
+    />
+
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
@@ -21,9 +34,9 @@
         <button class="menu-toggle" aria-label="Open menu">☰</button>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#certificates">Certificates</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#experience-and-education">Experience</a></li>
-          <li><a href="#experience-and-education">Education</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
 
@@ -34,37 +47,33 @@
 
       <div class="mobile-menu">
         <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#certificates">Certificates</a>
         <a href="#projects">Projects</a>
-        <a href="#experience-and-education">Experience</a>
-        <a href="#experience-and-education">Education</a>
         <a href="#contact">Contact</a>
       </div>
     </header>
     <main>
-      <!-- About Section -->
+      <!-- hero Section -->
 
-      <section id="about" class="about">
-        <div class="about-content">
-          <p class="about-intro">Hello, I'm</p>
-
+      <section class="hero">
+        <div class="hero-content">
           <h1>Mughammad Case</h1>
 
-          <h2>Software Developer</h2>
-
-          <p class="about-description">
-            I enjoy building modern web applications, creating intuitive user
-            experiences, and continuously improving my development skills
-            through practical projects.
+          <p class="hero-description">
+            Currently a resolution analyst: I investigate faults, test fixes and
+            watch for outages. It made me curious about the networks underneath,
+            so now I'm digging deeper.
           </p>
 
-          <div class="about-actions">
+          <div class="hero-actions">
             <a href="#projects" class="primary-button"> View Projects </a>
 
             <a href="#contact" class="secondary-button"> Contact Me </a>
           </div>
         </div>
 
-        <div class="about-image">
+        <div class="hero-image">
           <img
             src="./assets/mugcas-portfolio.jpg"
             alt="Portrait of Mughammad Case"
@@ -72,208 +81,222 @@
         </div>
       </section>
 
+      <!-- About Section -->
+
+      <section id="about" class="page-section">
+        <svg
+          class="cable-plug"
+          width="28"
+          height="36"
+          viewBox="0 0 28 36"
+          aria-hidden="true"
+        >
+          <rect x="3" y="1" width="22" height="24" rx="3" fill="var(--cable)" />
+          <path
+            d="M8 4v7M12 4v7M16 4v7M20 4v7"
+            stroke="#e3be62"
+            stroke-width="2"
+          />
+          <path d="M8 25h12l-3 10h-6z" fill="var(--cable)" />
+        </svg>
+
+        <h2>About</h2>
+
+        <div class="about-content">
+          <p>
+            It started with a web development course. I was there to learn how
+            to build pages, but the part that stuck was what happens around
+            them: what a server does, and how HTTP carries a request there and
+            an answer back.
+          </p>
+
+          <p>
+            I finished the course while working full time in support, where I
+            now investigate what went wrong when something breaks. I signed up
+            for web development, and networking found me along the way.
+          </p>
+
+          <details class="network-note">
+            <summary>How did you find this page?</summary>
+            <p>
+              Your browser only had a name, mughammadcase.github.io. DNS turned
+              it into a number, called an IP address, like looking someone up in
+              a phone book. Then your browser knew where to go.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+
+      <section id="experience" class="page-section">
+        <h2>Experience</h2>
+
+        <div class="role-list">
+          <article class="role">
+            <h3>Resolution Analyst (Product)</h3>
+            <p class="role-meta">SuperSportBet, February 2026 to present</p>
+            <p>
+              Investigate escalated faults using logs, back-office systems and
+              Grafana, then log them in Jira with evidence and retest until
+              they're fixed.
+            </p>
+          </article>
+
+          <article class="role">
+            <h3>Customer Service Advisor</h3>
+            <p class="role-meta">
+              SuperSportBet, December 2024 to January 2026
+            </p>
+            <p>
+              First-line support by phone, email and live chat. Stepped up as
+              second in charge, running briefings and handling escalations.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Certificates Section -->
+
+      <section id="certificates" class="page-section">
+        <h2>Certificates</h2>
+
+        <ul class="certificate-list">
+          <li>
+            <span class="certificate-name">
+              Full Stack Web Development, CodeSpace Academy
+            </span>
+            <span class="certificate-date">2025 to 2026</span>
+          </li>
+
+          <!-- New certs will be added here, above the spare port -->
+
+          <li class="spare-port">
+            <svg width="30" height="26" viewBox="0 0 30 26" aria-hidden="true">
+              <rect width="30" height="26" rx="3" fill="var(--port)" />
+              <path d="M6 22V9h4V5h10v4h4v13z" fill="#121a1d" />
+              <path d="M12 7v4M15 7v4M18 7v4" stroke="#c9a24a" />
+            </svg>
+            <span>Spare port, saved for my future certificates.</span>
+          </li>
+        </ul>
+      </section>
+
       <!-- Projects Section -->
 
-      <section id="projects" class="projects">
-        <div class="section-header">
-          <h2>Featured Projects</h2>
-          <p>
-            My recent projects showcasing my skills in front-end development,
-            responsive design, API integration, and modern JavaScript
-            development.
-          </p>
-        </div>
+      <section id="projects" class="page-section">
+        <h2>Projects</h2>
 
-        <div class="projects-grid">
-          <a
-            href="https://github.com/mughammadcase/MUGCAS25563_PTO2508_Mughammad_Case_JSLPP"
-            target="_blank"
-            class="project-card"
-          >
-            <div class="project-image">
-              <img
-                src="./assets/kanban-application.png"
-                alt="Screenshot of Kanban Task Management Application"
-              />
-            </div>
+        <div class="project-list">
+          <!-- Networking projects will be added here, above the others -->
 
-            <div class="project-content">
-              <h3>Kanban Task Management App</h3>
-              <p>
-                A fully functional Kanban-style task management application for
-                organising tasks across three columns: Todo, Doing, and Done.
-              </p>
-              <div class="project-technologies">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>Local Storage</span>
-              </div>
-            </div>
-          </a>
-
-          <a
-            href="https://github.com/mughammadcase/MUGCAS25563_PTO2508_Mughammad_Case_DJS03"
-            target="_blank"
-            class="project-card"
-          >
-            <div class="project-image">
-              <img
-                src="./assets/react-podcast-application.png"
-                alt="Screenshot of Podcast Application"
-              />
-            </div>
-
-            <div class="project-content">
-              <h3>Podcast App</h3>
-              <p>
-                Podcast App is a React built landing page that allows users to
-                browse and discover podcasts from an external API.
-              </p>
-              <div class="project-technologies">
-                <span>React</span>
-                <span>JavaScript</span>
-                <span>Vite</span>
-                <span>Fetch API</span>
-              </div>
-            </div>
-          </a>
-        </div>
-      </section>
-
-      <section id="experience-and-education" class="experience-education">
-        <div class="section-header">
-          <h2>Experience & Education</h2>
-
-          <p>
-            My professional experience and learning journey in software
-            development.
-          </p>
-        </div>
-
-        <div class="experience-container">
-          <div class="experience-block">
-            <h3>Work Experience</h3>
-
-            <div class="experience-card">
-              <h4>Product Specialist</h4>
-
-              <p class="company-name">SuperSportBet</p>
-
-              <p class="experience-description">
-                Collaborate with Customer Service, Product, and Technology teams
-                to investigate platform issues, analyse product performance, and
-                support the delivery of product improvements that enhance the
-                customer experience.
-              </p>
-
-              <div class="experience-skills">
-                <span>Product Analysis</span>
-                <span>Cross-functional Collaboration</span>
-                <span>Problem Solving</span>
-                <span>Agile</span>
-                <span>Jira</span>
-                <span>Postman</span>
-                <span>Grafana</span>
-                <span>Strapi</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="experience-block">
-            <h3>Education</h3>
-
-            <div class="experience-card">
-              <h4>Software Development</h4>
-
-              <p class="company-name">CodeSpace Academy</p>
-
-              <p class="experience-description">
-                Completed practical projects focused on modern web development
-                and software engineering principles.
-              </p>
-
-              <div class="experience-skills">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>React</span>
-                <span>Git</span>
-                <span>GitHub</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="contact">
-        <div class="contact-grid">
-          <div class="contact-content">
-            <h2>Let's Connect</h2>
-
+          <article class="project-card">
+            <h3>CommitGen</h3>
             <p>
-              I'm currently interested in the following opportunities where I
-              can continue growing as a software developer while contributing to
-              meaningful projects:
+              A tool that writes standard Git commit messages. I use the same
+              format for this site.
             </p>
+            <p class="project-tech">JavaScript, HTML, CSS, GitHub Actions</p>
+            <p class="project-links">
+              <a
+                href="https://mughammadcase.github.io/commitgen/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Open CommitGen</a
+              >
+              <a
+                href="https://github.com/mughammadcase/commitgen"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View code</a
+              >
+            </p>
+          </article>
 
-            <ul class="opportunity-list">
-              <li>Junior Software Developer Roles</li>
-              <li>Front-End Development Opportunities</li>
-              <li>React & JavaScript Projects</li>
-              <li>Developer Collaborations</li>
-            </ul>
-          </div>
+          <article class="project-card">
+            <h3>Podcast Explorer</h3>
+            <p>
+              A web app that loads live podcast data from an API, with search,
+              filters and an audio player.
+            </p>
+            <p class="project-tech">React, JavaScript, REST API</p>
+            <p class="project-links">
+              <a
+                href="https://podcast-explorer-navy.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Open Podcast Explorer</a
+              >
+              <a
+                href="https://github.com/mughammadcase/MUGCAS25563_PTO2508_Mughammad_Case_DJSPP"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View code</a
+              >
+            </p>
+          </article>
+        </div>
+      </section>
 
-          <div class="contact-details">
-            <h3>Contact Details:</h3>
+      <section id="contact" class="page-section">
+        <h2>Contact</h2>
 
-            <div class="contact-item">
-              <span>Email</span>
-              <a href="mailto:ghammad23@icloud.com"> ghammad23@icloud.com </a>
-            </div>
+        <div class="contact-content">
+          <p>
+            I'm based in Cape Town and looking for a service desk role, with a
+            path into networking from there.
+          </p>
 
-            <div class="contact-item">
-              <span>GitHub</span>
-              <a href="https://github.com/mughammadcase/" target="_blank">
-                github.com/mughammadcase
-              </a>
-            </div>
-
-            <div class="contact-item">
-              <span>LinkedIn</span>
+          <ul class="contact-links">
+            <li>
+              <a href="mailto:ghammad23@icloud.com">Email</a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/mughammadcase"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </li>
+            <li>
               <a
                 href="https://www.linkedin.com/in/mughammad-case-56a940232/"
                 target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn</a
               >
-                linkedin.com/in/mughammad-case
-              </a>
-            </div>
-          </div>
+            </li>
+          </ul>
         </div>
+
+        <p class="cable-end">
+          <svg
+            class="cable-port"
+            width="40"
+            height="44"
+            viewBox="0 0 40 44"
+            aria-hidden="true"
+          >
+            <rect width="40" height="44" rx="4" fill="var(--port)" />
+            <rect x="7" y="5" width="6" height="5" rx="1" fill="var(--led)" />
+            <rect x="27" y="5" width="6" height="5" rx="1" fill="var(--led)" />
+            <path d="M7 38V14h26v24z" fill="#121a1d" />
+            <path d="M18 0h4v14h7v18H11V14h7z" fill="var(--cable)" />
+          </svg>
+
+          Connected. Thanks for stopping by.
+
+          <span class="console-hint"
+            >Curious how you got here? Open the console.</span
+          >
+        </p>
       </section>
     </main>
 
     <footer class="footer">
-      <p class="footer-name">Mughammad Case</p>
-
-      <p class="footer-role">Software Developer</p>
-
-      <div class="footer-links">
-        <a href="https://github.com/mughammadcase" target="_blank">GitHub</a>
-
-        <a
-          href="https://www.linkedin.com/in/mughammad-case-56a940232/"
-          target="_blank"
-          >LinkedIn</a
-        >
-
-        <a href="mailto:ghammad23@icloud.com">Email</a>
-      </div>
-
-      <a href="#about" class="back-to-top"> Back to Top</a>
-
-      <p class="footer-copyright">© 2026 Mughammad Case</p>
+      <p>© 2026 Mughammad Case</p>
+      <a href="#top" class="back-to-top">Back to top</a>
     </footer>
 
     <script type="module" src="./js/main.js"></script>
