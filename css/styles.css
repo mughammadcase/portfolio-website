@@ -8,15 +8,16 @@
   --text-primary: #18252a;
   --text-secondary: #4b5c62;
   --text-body: #18252a;
+  --text-hint: #627278;
+
+  --link: #1b6283;
 
   --nav-background: rgba(255, 255, 255, 0.7);
   --nav-border: rgba(255, 255, 255, 0.4);
 
   --button-primary: #18252a;
 
-  --link: #1b6283;
   --line: #c5d1d5;
-
   --port: #a9b8bd;
   --cable: #2c7fa6;
   --led: #1fa35f;
@@ -31,15 +32,16 @@ body.dark-theme {
   --text-primary: #edf2f1;
   --text-secondary: #b9c6c8;
   --text-body: #edf2f1;
+  --text-hint: #84959b;
+
+  --link: #a9d8e6;
 
   --nav-background: rgba(40, 54, 59, 0.7);
   --nav-border: rgba(255, 255, 255, 0.12);
 
   --button-primary: #edf2f1;
 
-  --link: #a9d8e6;
   --line: #46585f;
-
   --port: #43565d;
   --cable: #4fa3c7;
   --led: #6fe39b;
@@ -349,6 +351,12 @@ body.dark-theme .hero-image img {
   color: var(--text-secondary);
 }
 
+.console-hint {
+  margin-left: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-hint);
+}
+
 @media (max-width: 699px) {
   .page-section {
     --cable-position: 1.5rem;
@@ -368,6 +376,10 @@ body.dark-theme .hero-image img {
 
   #contact::before {
     bottom: 4rem;
+  }
+
+  .console-hint {
+    display: none;
   }
 }
 
