@@ -119,12 +119,25 @@ a {
 }
 
 .nav-links a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   color: var(--text-primary);
-  transition: color 0.2s ease;
 }
 
-.nav-links a:hover {
-  color: var(--text-primary);
+/* Link light: grey when idle and green for the section on screen */
+
+.nav-links a::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: var(--line);
+  transition: background 0.2s ease;
+}
+
+.nav-links a[aria-current]::before {
+  background: var(--led);
 }
 
 .nav-actions {
